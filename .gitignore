@@ -17,3 +17,5 @@ Thumbs.db
 CLAUDE.md
 .cursor/
 Requirements-fromNarrative.json
+# Local link to shared editor rules; build.fhir.org rejects links that point outside the repository
+.cursor/rules

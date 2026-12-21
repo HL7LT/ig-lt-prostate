@@ -160,34 +160,42 @@ Description: "EU Imaging Composition for prostate mpMRI with structured sections
 * event[+].detail[+].concept = $sct#103693007 "Diagnostic procedure (procedure)"
 * event[=].detail[=].reference = Reference(procedure-prostate-mpmri-example)
 * section[imagingstudy].title = "Imaging Study"
+* section[imagingstudy].code = $loinc#18726-0
 * section[imagingstudy].entry[+] = Reference(imagingstudy-prostate-mpmri-example)
 * section[imagingstudy].text.status = #generated
 * section[imagingstudy].text.div = "<div xmlns='http://www.w3.org/1999/xhtml'>Multiparametric prostate MRI performed. PI-RADS 5 anterior transition zone lesion (~32 mm). PRECISE 3 stable disease.</div>"
 * section[order].title = "Order"
+* section[order].code = $loinc#55115-0 "Requested imaging studies information Document"
 * section[order].text.status = #generated
 * section[order].text.div = "<div xmlns='http://www.w3.org/1999/xhtml'><p>Order information not specified.</p></div>"
 * section[order].emptyReason = $list-empty-reason#notasked "Not Asked"
 * section[history].title = "History"
+* section[history].code = $loinc#11329-0 "History general Narrative - Reported"
 * section[history].text.status = #generated
 * section[history].text.div = "<div xmlns='http://www.w3.org/1999/xhtml'><p>Clinical history not documented.</p></div>"
 * section[history].emptyReason = $list-empty-reason#notasked "Not Asked"
 * section[procedure].title = "Procedure"
+* section[procedure].code = $loinc#55111-9 "Current imaging procedure descriptions Document"
 * section[procedure].text.status = #generated
 * section[procedure].text.div = "<div xmlns='http://www.w3.org/1999/xhtml'><p>Procedure details not included.</p></div>"
 * section[procedure].emptyReason = $list-empty-reason#notasked "Not Asked"
 * section[comparison].title = "Comparison"
+* section[comparison].code = $loinc#18834-2 "Radiology Comparison study (narrative)"
 * section[comparison].text.status = #generated
 * section[comparison].text.div = "<div xmlns='http://www.w3.org/1999/xhtml'><p>No prior studies available.</p></div>"
 * section[comparison].emptyReason = $list-empty-reason#notasked "Not Asked"
 * section[findings].title = "Findings"
+* section[findings].code = $loinc#59776-5 "Findings"
 * section[findings].text.status = #generated
 * section[findings].text.div = "<div xmlns='http://www.w3.org/1999/xhtml'>Anterior transition zone lesion with PI-RADS 5. No seminal vesicle or neurovascular bundle invasion. Possible capsular contact anteriorly.</div>"
 * section[findings].entry[+] = Reference(imfinding-prostate-lesion1-example)
 * section[impression].title = "Impression"
+* section[impression].code = $loinc#19005-8 "Radiology Imaging study [Impression] (narrative)"
 * section[impression].text.status = #generated
 * section[impression].text.div = "<div xmlns='http://www.w3.org/1999/xhtml'>PI-RADS 5 lesion in the anterior transition zone (~32 mm), extending across midline. PRECISE 3 stable disease. Imaging features consistent with high-suspicion malignancy.</div>"
 * section[impression].entry[+] = Reference(imfinding-prostate-lesion1-example)
 * section[recommendation].title = "Recommendation"
+* section[recommendation].code = $loinc#18783-1 "Radiology Study recommendation (narrative)"
 * section[recommendation].text.status = #generated
 * section[recommendation].text.div = "<div xmlns='http://www.w3.org/1999/xhtml'><p>Recommendations pending clinical review.</p></div>"
 * section[recommendation].emptyReason = $list-empty-reason#notasked "Not Asked"
